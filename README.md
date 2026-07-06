@@ -1,70 +1,71 @@
-# Getting Started with Create React App
+# 💰 Ilkoom Expense Tracker
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Deskripsi Proyek
 
-## Available Scripts
+Ilkoom Expense Tracker adalah sebuah aplikasi web mini yang dirancang untuk memudahkan pengguna dalam mengelola keuangan pribadi. Aplikasi ini memungkinkan pencatatan transaksi pemasukan dan pengeluaran secara terorganisir. Fitur utamanya adalah kalkulasi otomatis yang menampilkan total saldo saat ini dalam sebuah 'saldo box' yang menonjol, memberikan gambaran instan mengenai status keuangan Anda.
 
-In the project directory, you can run:
+Aplikasi ini menggunakan teknologi modern untuk memastikan antarmuka pengguna yang responsif dan penyimpanan data yang real-time.
 
-### `npm start`
+## 🚀 Fitur Utama
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- **Dashboard Ringkas:** Menampilkan total saldo aktual berdasarkan riwayat transaksi.
+- **Pencatatan Pemasukan & Pengeluaran:** Formulir mudah digunakan untuk menambahkan transaksi baru dengan detail tanggal, keterangan, dan nominal (positif untuk pemasukan, negatif untuk pengeluaran).
+- **Kalkulasi Otomatis:** Sistem secara otomatis menghitung selisih antara total pemasukan dan pengeluaran.
+- **Tampilan Data Terpisah:** Menampilkan daftar transaksi pemasukan dan pengeluaran secara terpisah untuk kemudahan analisis.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ Teknologi yang Digunakan
 
-### `npm test`
+Proyek ini dibangun menggunakan:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- [React JS](https://reactjs.org/) - Framework JavaScript untuk membangun antarmuka pengguna.
+- [CSS Bootstrap](https://getbootstrap.com/) - Framework CSS untuk desain yang responsif dan estetis.
+- [Firebase Realtime Database](https://firebase.google.com/) - Sebagai database REST API untuk penyimpanan data transaksi secara real-time.
 
-### `npm run build`
+## 💻 Cara Menjalankan Proyek Secara Lokal
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Untuk mencoba proyek ini di lingkungan lokal Anda, ikuti langkah-langkah berikut:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 1. Clone repositori ini:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+git clone [https://github.com/username-anda/repo-anda.git](https://github.com/username-anda/repo-anda.git)
+```
 
-### `npm run eject`
+### 2. Masuk ke direktori proyek:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Buka terminal atau Git Bash, lalu jalankan perintah:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+cd nama-repo
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 3. Install Dependencies
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Unduh semua library pendukung yang dibutuhkan oleh proyek:
 
-## Learn More
+```bash
+npm install
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 4. Atur Environment Variable (.env)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Buat file bernama .env di direktori utama proyek (sejajar dengan package.json), lalu masukkan URL Firebase Realtime Database Anda
 
-### Code Splitting
+```env
+REACT_APP_FIREBASE_URL=[https://nama-database-anda.firebaseio.com](https://nama-database-anda.firebaseio.com)
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 5. Jalankan Server Lokal
 
-### Analyzing the Bundle Size
+Nyalakan aplikasi di browser lokal Anda:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+```bash
+npm start
+```
 
-### Making a Progressive Web App
+Buka browser dan akses alamat `http://localhost:3000`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+📸 Demo Aplikasi
+Aplikasi ini telah dideploy dan dapat diakses secara live di: `https://dons-expense-tracker.web.app/`
